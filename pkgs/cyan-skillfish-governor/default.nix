@@ -7,14 +7,14 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cyan-skillfish-governor";
-  version = "0.1.2";
+  version = "0.1.3";
   src = fetchFromGitHub {
     owner = "Magnap";
     repo = "cyan-skillfish-governor";
     tag = "v" + finalAttrs.version;
-    hash = "sha256-B7rfCul+vF0Qo9nmNOIvSEeH724Zp2q4GRbm7RgyJXk=";
+    hash = "sha256-EJhgk3ixZvLsZ9rbQ7LDJtx3K8K/qEraDwBrkOtHPuk=";
   };
-  cargoHash = "sha256-0PdEyhDqcLVk5QFQvzHds1Aqof7qBrEFxHRFk8V9CoA=";
+  cargoHash = "sha256-Lg7ZPDqLd+6X0VSIIYQg1m8Q+rnL5LEPa8C2LZAPbhA=";
   buildInputs = [ libdrm ];
   meta = {
     description = "Cyan Skillfish GPU governor";
